@@ -1,0 +1,8 @@
+{
+  "name": "Flood - Safety",
+  "description": "An advanced AI-powered disaster monitoring and rescue coordination system. Features real-time environmental sensing, motion analysis, automated SOS triggering, and Gemini-powered escape navigation.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
